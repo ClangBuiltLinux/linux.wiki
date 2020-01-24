@@ -31,6 +31,19 @@
     - [Using the Clang Integrated Assembler to compile the Linux Kernel - B. Adelstein-Lelbach, LSU](https://www.youtube.com/watch?v=YP2FXXYF8lw)
     - [How to make the unified arch/x86/ tree of the Kernel work with clang - Jan-Simon Möller](https://www.youtube.com/watch?v=R_zCs238S3A)
     - [Clang Static Analyzer - Eduard Bachmakov, Linux Foundation (GSoC)](https://www.youtube.com/watch?v=tJJb-7mMWFw)
+- 2014
+  - **Linux Plumbers Conference 2014**
+    - [notes](https://blog.linuxplumbersconf.org/2014/wp-content/uploads/2014/10/LPC2014_LLVM.txt)
+    - [What's new in the LLVM Ecosystem, and how does that affect the kernel?](https://blog.linuxplumbersconf.org/2014/ocw/system/presentations/2571/original/MClow%20-%20LLVM%20Plumbers%202014.pdf)
+    - [LLVMLinux: Patch status](https://blog.linuxplumbersconf.org/2014/ocw/system/presentations/2319/original/2014-LPC.pdf)
+    - [LLVMLinux on x86 and what is left to make allyesconfig](https://blog.linuxplumbersconf.org/2014/ocw/system/presentations/2391/original/Presentation%20Plumbers%20llvmlinux%20x86.pdf)
+  - **2014 LLVM Developers' Meeting**
+    - [swviz: Sofware Visualizer](https://llvm.org/devmtg/2014-10/Slides/Dwivedi-SWViz.pdf), [poster](https://llvm.org/devmtg/2014-10/Slides/Dwivdei-SWVizPoster.pdf)
+- 2015
+  - **Linux Plumbers Conference 2015**
+    - [Using Clang Static Analyzer With the Linux Kernel Code](https://blog.linuxplumbersconf.org/2015/ocw/system/presentations/3231/original/2015-LPC-Clang-static-analyzer-kernel.pdf)
+    - [LLVMLinux on x86 state of the union](https://blog.linuxplumbersconf.org/2015/ocw/system/presentations/3225/original/LPC.pdf)
+    - [etherpad notes](https://etherpad.openstack.org/p/LPC2015_LLVM)
 - 2016
   - **Linux Plumbers Conference 2016**
     - [AOSP’s switch to Clang](https://blog.linuxplumbersconf.org/2016/ocw/system/presentations/3681/original/LPC16%20-%20AOSP's%20switch%20to%20Clang(2).pdf)
