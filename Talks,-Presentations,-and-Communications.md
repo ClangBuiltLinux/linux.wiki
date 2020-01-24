@@ -2,6 +2,14 @@
 - [Clang patch stacks for LTS kernels and status update](https://lkml.org/lkml/2017/11/22/943)
 
 # Talks
+- **LFCS 2011**
+  - [slides](https://web.archive.org/web/20140908200524/https://events.linuxfoundation.org/slides/2011/lfcs/lfcs2011_llvm_lelbach.pdf)
+- **LLVM EU 2012 Conference**
+  - [slides](https://web.archive.org/web/20170628115150/http://llvm.org/devmtg/2012-04-12/Slides/Mark_Charlebois.pdf)
+  - [video](https://www.youtube.com/watch?v=agO40kLhPbw)
+- **LinuxCon Japan 2012**
+  - [slides](https://web.archive.org/web/20140513234706/http://events.linuxfoundation.org/images/stories/pdf/lcjp2012_charlebois.pdf?a)
+  - [slides](https://web.archive.org/web/20140513234704/http://events.linuxfoundation.org/images/stories/pdf/lcjp2012_matsumotoh.pdf)
 - **Linux Plumbers Conference 2017**
   - [abstract](https://blog.linuxplumbersconf.org/2017/ocw/proposals/4799)
   - [slides](https://blog.linuxplumbersconf.org/2017/ocw//system/presentations/4799/original/LPC%202017-%20Clang%20built%20kernels.pdf)
