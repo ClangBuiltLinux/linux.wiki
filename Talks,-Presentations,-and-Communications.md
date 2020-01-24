@@ -58,6 +58,10 @@
 - 2016
   - **Linux Plumbers Conference 2016**
     - [AOSP’s switch to Clang](https://blog.linuxplumbersconf.org/2016/ocw/system/presentations/3681/original/LPC16%20-%20AOSP's%20switch%20to%20Clang(2).pdf)
+  - **Embedded Linux Conference & OpenIoT Summit Europe**
+    - [Clinging To Clang](http://events17.linuxfoundation.org/sites/events/files/slides/Clinging-to-clang-v2.pdf)
+  - **EMBEDDED LINUX CONFERENCE 2016**
+    - [BUILDING EMBEDDED LINUX SYSTEMS WITH CLANG](http://events17.linuxfoundation.org/sites/events/files/slides/Embedded-linux-with-clang.pdf)
 - 2017
   - **Linux Plumbers Conference 2017**
     - [abstract](https://blog.linuxplumbersconf.org/2017/ocw/proposals/4799)
@@ -92,6 +96,8 @@
   - **Linux Plumbers Conference 2019**
     - [abstract](https://linuxplumbersconf.org/event/4/contributions/521/)
     - [slides](https://linuxplumbersconf.org/event/4/contributions/521/attachments/355/586/LPC-2019-toolchains-ClangBuiltLinux.pdf)
+  - **Embedded Recipes 2019**
+    - LLVM / Clang integration [slides](https://www.slideshare.net/ennael/embedded-recipes-2019-llvm-clang-integration), [video](https://www.youtube.com/watch?v=j-BtL8IVaLg)
 
 # Blog Posts
 - [LFCS: Building the kernel with Clang](https://lwn.net/Articles/441018/)
