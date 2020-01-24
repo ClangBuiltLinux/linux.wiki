@@ -17,13 +17,13 @@
     - [slides](https://web.archive.org/web/20140513234704/http://events.linuxfoundation.org/images/stories/pdf/lcjp2012_matsumotoh.pdf)
   - **Linux Plumbers Conf 2012**
     - [LLVM Toolchain - Update and State of Building Linux with LLVM](http://www.linuxplumbersconf.org/2012/wp-content/uploads/2012/09/2012-LPC-LLVMLinux-bw2.odp)
-    - [Linux Kernel on x86 built with LLVM/Clang](https://web.archive.org/web/20150919164847/http://www.linuxplumbersconf.org/2012/wp-content/uploads/2012/09/2012-LPC-LLVMLinux-jsm1.pdf)
+    - [Linux Kernel on x86 built with LLVM/Clang](https://web.archive.org/web/20150919164847/http://www.linuxplumbersconf.org/2012/wp-content/uploads/2012/09/2012-LPC-LLVMLinux-jsm1.pdf), [video](https://www.youtube.com/watch?v=uijNc9gztDs)
 - 2013
   - **FOSDEM 2013**
     - [abstract](https://archive.fosdem.org/2013/schedule/event/the_llvmlinux_project/)
     - [video](https://ftp.heanet.ie/mirrors/fosdem-video/2013/lightningtalks/The_LLVMLinux_Project.webm)
   - **Embedded Linux Conference 2013**
-    - [Embedded Linux Conference 2013 - LLVMLinux: Compiling the Linux Kernel with LLVM](https://www.youtube.com/watch?v=TiLPL-zMndM)
+    - [Embedded Linux Conference 2013 - LLVMLinux: Compiling the Linux Kernel with LLVM](https://www.youtube.com/watch?v=TiLPL-zMndM), [slides](https://elinux.org/images/0/01/Webster.pdf)
   - **Linux Plumbers Conference 2013**
     - [schedule](https://blog.linuxplumbersconf.org/2013/resources-slides-and-videos)
     - [Linux kernel and user space for Hexagon DSP with LLVM - A. Dasgupta & P. Potoplyak, Qualcomm](https://www.youtube.com/watch?v=N5-Z2FQ4qtI)
@@ -31,6 +31,12 @@
     - [Using the Clang Integrated Assembler to compile the Linux Kernel - B. Adelstein-Lelbach, LSU](https://www.youtube.com/watch?v=YP2FXXYF8lw)
     - [How to make the unified arch/x86/ tree of the Kernel work with clang - Jan-Simon Möller](https://www.youtube.com/watch?v=R_zCs238S3A)
     - [Clang Static Analyzer - Eduard Bachmakov, Linux Foundation (GSoC)](https://www.youtube.com/watch?v=tJJb-7mMWFw)
+  - **LinuxCon 2013**
+    - [LLVMLinux: The Linux Kernel with Dragon Wings - Behan Webster, Converse in Code Inc.](https://www.youtube.com/watch?v=XlOQge-kSlA)
+  - **Android Builders Summit 2013**
+    - [Android Builders Summit 2013 - LLVMLinux: Compiling Android with LLVM](https://www.youtube.com/watch?v=v8QgNhPMRJo)
+  - **Collaboration Summit 2013**
+    - [Collaboration Summit 2013 - LLVMLinux: The Linux Kernel with Dragon Wings](https://www.youtube.com/watch?v=oGr4KghvxqU)
 - 2014
   - **Linux Plumbers Conference 2014**
     - [notes](https://blog.linuxplumbersconf.org/2014/wp-content/uploads/2014/10/LPC2014_LLVM.txt)
@@ -39,6 +45,11 @@
     - [LLVMLinux on x86 and what is left to make allyesconfig](https://blog.linuxplumbersconf.org/2014/ocw/system/presentations/2391/original/Presentation%20Plumbers%20llvmlinux%20x86.pdf)
   - **2014 LLVM Developers' Meeting**
     - [swviz: Sofware Visualizer](https://llvm.org/devmtg/2014-10/Slides/Dwivedi-SWViz.pdf), [poster](https://llvm.org/devmtg/2014-10/Slides/Dwivdei-SWVizPoster.pdf)
+    - [LLVMLinux: The Linux Kernel with Dragon Wings](https://llvm.org/devmtg/2014-02/slides/moller-llvmlinux.pdf)
+  - **2014 Linaro Connect**
+    - [LCU14-209: LLVM Linux](https://www.youtube.com/watch?v=gcVQxjb6iQ4), [slides](https://www.slideshare.net/linaroorg/lcu14-209-llvm-linux-39165110)
+  - **2014 FOSDEM**
+    - [The LLVMLinux Project](https://www.irill.org/media/llvm-fosdem-2014/The_LLVMLinux_project.webm)
 - 2015
   - **Linux Plumbers Conference 2015**
     - [Using Clang Static Analyzer With the Linux Kernel Code](https://blog.linuxplumbersconf.org/2015/ocw/system/presentations/3231/original/2015-LPC-Clang-static-analyzer-kernel.pdf)
