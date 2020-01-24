@@ -26,6 +26,10 @@
   - [Linux kernel and user space for Hexagon DSP with LLVM - A. Dasgupta & P. Potoplyak, Qualcomm](https://www.youtube.com/watch?v=N5-Z2FQ4qtI)
   - [Variable Length Arrays in Structs (VLAIS) - M. Charlebois, Qualcomm ; Behan Webster](https://www.youtube.com/watch?v=aliQx0uDSX0)
   - [Using the Clang Integrated Assembler to compile the Linux Kernel - B. Adelstein-Lelbach, LSU](https://www.youtube.com/watch?v=YP2FXXYF8lw)
+  - [How to make the unified arch/x86/ tree of the Kernel work with clang - Jan-Simon Möller](https://www.youtube.com/watch?v=R_zCs238S3A)
+  - [Clang Static Analyzer - Eduard Bachmakov, Linux Foundation (GSoC)](https://www.youtube.com/watch?v=tJJb-7mMWFw)
+- **Linux Plumbers Conference 2016**
+  - [AOSP’s switch to Clang](https://blog.linuxplumbersconf.org/2016/ocw/system/presentations/3681/original/LPC16%20-%20AOSP's%20switch%20to%20Clang(2).pdf)
 - **Linux Plumbers Conference 2017**
   - [abstract](https://blog.linuxplumbersconf.org/2017/ocw/proposals/4799)
   - [slides](https://blog.linuxplumbersconf.org/2017/ocw//system/presentations/4799/original/LPC%202017-%20Clang%20built%20kernels.pdf)
