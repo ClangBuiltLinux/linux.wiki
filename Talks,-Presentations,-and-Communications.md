@@ -13,6 +13,12 @@
 - **LinuxCon Japan 2012**
   - [slides](https://web.archive.org/web/20140513234706/http://events.linuxfoundation.org/images/stories/pdf/lcjp2012_charlebois.pdf?a)
   - [slides](https://web.archive.org/web/20140513234704/http://events.linuxfoundation.org/images/stories/pdf/lcjp2012_matsumotoh.pdf)
+- **Linux Plumbers Conf 2012**
+  - [LLVM Toolchain - Update and State of Building Linux with LLVM](http://www.linuxplumbersconf.org/2012/wp-content/uploads/2012/09/2012-LPC-LLVMLinux-bw2.odp)
+  - [Linux Kernel on x86 built with LLVM/Clang](https://web.archive.org/web/20150919164847/http://www.linuxplumbersconf.org/2012/wp-content/uploads/2012/09/2012-LPC-LLVMLinux-jsm1.pdf)
+- ** FOSDEM 2013**
+  - [abstract](https://archive.fosdem.org/2013/schedule/event/the_llvmlinux_project/)
+  - [video](https://ftp.heanet.ie/mirrors/fosdem-video/2013/lightningtalks/The_LLVMLinux_Project.webm)
 - **Embedded Linux Conference 2013**
   - [Embedded Linux Conference 2013 - LLVMLinux: Compiling the Linux Kernel with LLVM](https://www.youtube.com/watch?v=TiLPL-zMndM)
 - **Linux Plumbers Conference 2013**
