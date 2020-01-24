@@ -9,6 +9,7 @@
     - [commits](http://git.linuxfoundation.org/?p=llvmlinux.git;a=shortlog;pg=22)
     - [web archive](https://web.archive.org/web/20171024235142/http://llvm.linuxfoundation.org/index.php/Main_Page)
     - [mailing list archive](https://lists.linuxfoundation.org/pipermail/llvmlinux/)
+    - [llvmdev mailing list announcement](https://lists.llvm.org/pipermail/llvm-dev/2012-September/053147.html)
 - 2016
   - [LLVMLinux post asking about project status](https://lists.linuxfoundation.org/pipermail/llvmlinux/2016-November/001494.html)
   - Android Userspace 100% Clang (Google Pixel)
