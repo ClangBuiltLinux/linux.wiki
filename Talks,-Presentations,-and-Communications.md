@@ -87,3 +87,4 @@
 - [Distributions looking at LLVM](https://lwn.net/Articles/487359/)
 - [LFCS 2012: LLVM and Linux](https://lwn.net/Articles/493312/)
 - [Control Flow Integrity in the Android kernel](https://android-developers.googleblog.com/2018/10/control-flow-integrity-in-android-kernel.html)
+- [Phoronix LLVMLinux tags](https://www.phoronix.com/scan.php?page=search&q=LLVMLinux)
