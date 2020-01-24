@@ -43,4 +43,7 @@
   - [slides](https://linuxplumbersconf.org/event/4/contributions/521/attachments/355/586/LPC-2019-toolchains-ClangBuiltLinux.pdf)
 
 # Blog Posts
+- [LFCS: Building the kernel with Clang](https://lwn.net/Articles/441018/)
+- [Distributions looking at LLVM](https://lwn.net/Articles/487359/)
+- [LFCS 2012: LLVM and Linux](https://lwn.net/Articles/493312/)
 - [Control Flow Integrity in the Android kernel](https://android-developers.googleblog.com/2018/10/control-flow-integrity-in-android-kernel.html)
