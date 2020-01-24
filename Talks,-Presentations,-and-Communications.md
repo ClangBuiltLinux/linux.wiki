@@ -4,6 +4,9 @@
 # Talks
 - **LFCS 2011**
   - [slides](https://web.archive.org/web/20140908200524/https://events.linuxfoundation.org/slides/2011/lfcs/lfcs2011_llvm_lelbach.pdf)
+- **2012 Youtube**
+  - [LLVMLlinux - Linux Kernel built with clang - booting into desktop !](https://www.youtube.com/watch?v=Jp04DMXH2Rg)
+  - [llvmlinux - Raspberry Pi support](https://www.youtube.com/watch?v=SnFU7DoBwSU)
 - **LLVM EU 2012 Conference**
   - [slides](https://web.archive.org/web/20170628115150/http://llvm.org/devmtg/2012-04-12/Slides/Mark_Charlebois.pdf)
   - [video](https://www.youtube.com/watch?v=agO40kLhPbw)
