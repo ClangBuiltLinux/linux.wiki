@@ -2,65 +2,72 @@
 - [Clang patch stacks for LTS kernels and status update](https://lkml.org/lkml/2017/11/22/943)
 
 # Talks
-- **LFCS 2011**
-  - [slides](https://web.archive.org/web/20140908200524/https://events.linuxfoundation.org/slides/2011/lfcs/lfcs2011_llvm_lelbach.pdf)
-- **2012 Youtube**
-  - [LLVMLlinux - Linux Kernel built with clang - booting into desktop !](https://www.youtube.com/watch?v=Jp04DMXH2Rg)
-  - [llvmlinux - Raspberry Pi support](https://www.youtube.com/watch?v=SnFU7DoBwSU)
-- **LLVM EU 2012 Conference**
-  - [slides](https://web.archive.org/web/20170628115150/http://llvm.org/devmtg/2012-04-12/Slides/Mark_Charlebois.pdf)
-  - [video](https://www.youtube.com/watch?v=agO40kLhPbw)
-- **LinuxCon Japan 2012**
-  - [slides](https://web.archive.org/web/20140513234706/http://events.linuxfoundation.org/images/stories/pdf/lcjp2012_charlebois.pdf?a)
-  - [slides](https://web.archive.org/web/20140513234704/http://events.linuxfoundation.org/images/stories/pdf/lcjp2012_matsumotoh.pdf)
-- **Linux Plumbers Conf 2012**
-  - [LLVM Toolchain - Update and State of Building Linux with LLVM](http://www.linuxplumbersconf.org/2012/wp-content/uploads/2012/09/2012-LPC-LLVMLinux-bw2.odp)
-  - [Linux Kernel on x86 built with LLVM/Clang](https://web.archive.org/web/20150919164847/http://www.linuxplumbersconf.org/2012/wp-content/uploads/2012/09/2012-LPC-LLVMLinux-jsm1.pdf)
-- **FOSDEM 2013**
-  - [abstract](https://archive.fosdem.org/2013/schedule/event/the_llvmlinux_project/)
-  - [video](https://ftp.heanet.ie/mirrors/fosdem-video/2013/lightningtalks/The_LLVMLinux_Project.webm)
-- **Embedded Linux Conference 2013**
-  - [Embedded Linux Conference 2013 - LLVMLinux: Compiling the Linux Kernel with LLVM](https://www.youtube.com/watch?v=TiLPL-zMndM)
-- **Linux Plumbers Conference 2013**
-  - [schedule](https://blog.linuxplumbersconf.org/2013/resources-slides-and-videos)
-  - [Linux kernel and user space for Hexagon DSP with LLVM - A. Dasgupta & P. Potoplyak, Qualcomm](https://www.youtube.com/watch?v=N5-Z2FQ4qtI)
-  - [Variable Length Arrays in Structs (VLAIS) - M. Charlebois, Qualcomm ; Behan Webster](https://www.youtube.com/watch?v=aliQx0uDSX0)
-  - [Using the Clang Integrated Assembler to compile the Linux Kernel - B. Adelstein-Lelbach, LSU](https://www.youtube.com/watch?v=YP2FXXYF8lw)
-  - [How to make the unified arch/x86/ tree of the Kernel work with clang - Jan-Simon Möller](https://www.youtube.com/watch?v=R_zCs238S3A)
-  - [Clang Static Analyzer - Eduard Bachmakov, Linux Foundation (GSoC)](https://www.youtube.com/watch?v=tJJb-7mMWFw)
-- **Linux Plumbers Conference 2016**
-  - [AOSP’s switch to Clang](https://blog.linuxplumbersconf.org/2016/ocw/system/presentations/3681/original/LPC16%20-%20AOSP's%20switch%20to%20Clang(2).pdf)
-- **Linux Plumbers Conference 2017**
-  - [abstract](https://blog.linuxplumbersconf.org/2017/ocw/proposals/4799)
-  - [slides](https://blog.linuxplumbersconf.org/2017/ocw//system/presentations/4799/original/LPC%202017-%20Clang%20built%20kernels.pdf)
-  - [LWN article](https://lwn.net/Articles/734071/)
-- **LLVM US Developer's Meeting 2017 Keynote**
-  - [slides](https://llvm.org/devmtg/2017-10/slides/Hines-CompilingAndroidKeynote.pdf)
-  - [video](https://www.youtube.com/watch?v=6l4DtR5exwo)
-- **Linaro Connect 2018**
-  - [slides](https://s3.amazonaws.com/connect.linaro.org/yvr18/presentations/yvr18-505.pdf)
-  - [video](https://youtu.be/eLN5SB_p6vI)
-- **Linux Plumbers Conference 2018**
-  - [slides](https://docs.google.com/presentation/d/1vJrsJ7fRSi6uidJWVSI2bg8aR19gXeshLgD0tcXfMqg/edit?usp=sharing)
-  - [video](https://www.youtube.com/watch?v=SSWUrWqnSz0)
-  - [Phoronix article](https://www.phoronix.com/scan.php?page=news_item&px=Clang-Kernel-2018)
-  - [Clang BoF Video](https://www.youtube.com/watch?v=-_wFcgBp0Y8&index=3&list=PLVsQ_xZBEyN2tq96cAph0Dcy6gJVq_Wqw&t=10455s)
-  - [Clang userspace Video](https://www.youtube.com/watch?v=-_wFcgBp0Y8&index=3&list=PLVsQ_xZBEyN2tq96cAph0Dcy6gJVq_Wqw&t=12294s) via [@berolinaro](https://github.com/berolinaro)
-- **LinuxConf AU 2019**
-  - [abstract](https://linux.conf.au/schedule/presentation/210/)
-  - [video](https://www.youtube.com/watch?v=6d6NGrSHyRE)
-- **FOSDEM '19**
-  - [abstract](https://fosdem.org/2019/schedule/event/llvm_kernel/)
-  - [slides](https://fosdem.org/2019/schedule/event/llvm_kernel/attachments/slides/3330/export/events/attachments/llvm_kernel/slides/3330/clang_linux_fosdem_19.pdf)
-  - video ([mp4](https://video.fosdem.org/2019/K.4.201/llvm_kernel.mp4), [webm](https://ftp.heanet.ie/mirrors/fosdem-video/2019/K.4.201/llvm_kernel.webm))
-  - [Phoronix Article](https://www.phoronix.com/scan.php?page=news_item&px=Google-2019-Clang-Kernel)
-- **Linaro Connect 2019**
-  - [abstract](https://bkk19.sched.com/event/L2H5/bkk19-112-building-the-linux-kernel-with-clang)
-  - [slides](https://static.sched.com/hosted_files/bkk19/b5/Linaro%20Connect%20%2719.pdf)
-  - [video](https://connect.linaro.org/resources/bkk19/bkk19-112/)
-- **Linux Plumbers Conference 2019**
-  - [abstract](https://linuxplumbersconf.org/event/4/contributions/521/)
-  - [slides](https://linuxplumbersconf.org/event/4/contributions/521/attachments/355/586/LPC-2019-toolchains-ClangBuiltLinux.pdf)
+- 2011
+  - **LFCS 2011**
+    - [slides](https://web.archive.org/web/20140908200524/https://events.linuxfoundation.org/slides/2011/lfcs/lfcs2011_llvm_lelbach.pdf)
+- 2012
+  - **2012 Youtube**
+    - [LLVMLlinux - Linux Kernel built with clang - booting into desktop !](https://www.youtube.com/watch?v=Jp04DMXH2Rg)
+    - [llvmlinux - Raspberry Pi support](https://www.youtube.com/watch?v=SnFU7DoBwSU)
+  - **LLVM EU 2012 Conference**
+    - [slides](https://web.archive.org/web/20170628115150/http://llvm.org/devmtg/2012-04-12/Slides/Mark_Charlebois.pdf)
+    - [video](https://www.youtube.com/watch?v=agO40kLhPbw)
+  - **LinuxCon Japan 2012**
+    - [slides](https://web.archive.org/web/20140513234706/http://events.linuxfoundation.org/images/stories/pdf/lcjp2012_charlebois.pdf?a)
+    - [slides](https://web.archive.org/web/20140513234704/http://events.linuxfoundation.org/images/stories/pdf/lcjp2012_matsumotoh.pdf)
+  - **Linux Plumbers Conf 2012**
+    - [LLVM Toolchain - Update and State of Building Linux with LLVM](http://www.linuxplumbersconf.org/2012/wp-content/uploads/2012/09/2012-LPC-LLVMLinux-bw2.odp)
+    - [Linux Kernel on x86 built with LLVM/Clang](https://web.archive.org/web/20150919164847/http://www.linuxplumbersconf.org/2012/wp-content/uploads/2012/09/2012-LPC-LLVMLinux-jsm1.pdf)
+- 2013
+  - **FOSDEM 2013**
+    - [abstract](https://archive.fosdem.org/2013/schedule/event/the_llvmlinux_project/)
+    - [video](https://ftp.heanet.ie/mirrors/fosdem-video/2013/lightningtalks/The_LLVMLinux_Project.webm)
+  - **Embedded Linux Conference 2013**
+    - [Embedded Linux Conference 2013 - LLVMLinux: Compiling the Linux Kernel with LLVM](https://www.youtube.com/watch?v=TiLPL-zMndM)
+  - **Linux Plumbers Conference 2013**
+    - [schedule](https://blog.linuxplumbersconf.org/2013/resources-slides-and-videos)
+    - [Linux kernel and user space for Hexagon DSP with LLVM - A. Dasgupta & P. Potoplyak, Qualcomm](https://www.youtube.com/watch?v=N5-Z2FQ4qtI)
+    - [Variable Length Arrays in Structs (VLAIS) - M. Charlebois, Qualcomm ; Behan Webster](https://www.youtube.com/watch?v=aliQx0uDSX0)
+    - [Using the Clang Integrated Assembler to compile the Linux Kernel - B. Adelstein-Lelbach, LSU](https://www.youtube.com/watch?v=YP2FXXYF8lw)
+    - [How to make the unified arch/x86/ tree of the Kernel work with clang - Jan-Simon Möller](https://www.youtube.com/watch?v=R_zCs238S3A)
+    - [Clang Static Analyzer - Eduard Bachmakov, Linux Foundation (GSoC)](https://www.youtube.com/watch?v=tJJb-7mMWFw)
+- 2016
+  - **Linux Plumbers Conference 2016**
+    - [AOSP’s switch to Clang](https://blog.linuxplumbersconf.org/2016/ocw/system/presentations/3681/original/LPC16%20-%20AOSP's%20switch%20to%20Clang(2).pdf)
+- 2017
+  - **Linux Plumbers Conference 2017**
+    - [abstract](https://blog.linuxplumbersconf.org/2017/ocw/proposals/4799)
+    - [slides](https://blog.linuxplumbersconf.org/2017/ocw//system/presentations/4799/original/LPC%202017-%20Clang%20built%20kernels.pdf)
+    - [LWN article](https://lwn.net/Articles/734071/)
+  - **LLVM US Developer's Meeting 2017 Keynote**
+    - [slides](https://llvm.org/devmtg/2017-10/slides/Hines-CompilingAndroidKeynote.pdf)
+    - [video](https://www.youtube.com/watch?v=6l4DtR5exwo)
+- 2018
+  - **Linaro Connect 2018**
+    - [slides](https://s3.amazonaws.com/connect.linaro.org/yvr18/presentations/yvr18-505.pdf)
+    - [video](https://youtu.be/eLN5SB_p6vI)
+  - **Linux Plumbers Conference 2018**
+    - [slides](https://docs.google.com/presentation/d/1vJrsJ7fRSi6uidJWVSI2bg8aR19gXeshLgD0tcXfMqg/edit?usp=sharing)
+    - [video](https://www.youtube.com/watch?v=SSWUrWqnSz0)
+    - [Phoronix article](https://www.phoronix.com/scan.php?page=news_item&px=Clang-Kernel-2018)
+    - [Clang BoF Video](https://www.youtube.com/watch?v=-_wFcgBp0Y8&index=3&list=PLVsQ_xZBEyN2tq96cAph0Dcy6gJVq_Wqw&t=10455s)
+    - [Clang userspace Video](https://www.youtube.com/watch?v=-_wFcgBp0Y8&index=3&list=PLVsQ_xZBEyN2tq96cAph0Dcy6gJVq_Wqw&t=12294s) via [@berolinaro](https://github.com/berolinaro)
+- 2019
+  - **LinuxConf AU 2019**
+    - [abstract](https://linux.conf.au/schedule/presentation/210/)
+    - [video](https://www.youtube.com/watch?v=6d6NGrSHyRE)
+  - **FOSDEM '19**
+    - [abstract](https://fosdem.org/2019/schedule/event/llvm_kernel/)
+    - [slides](https://fosdem.org/2019/schedule/event/llvm_kernel/attachments/slides/3330/export/events/attachments/llvm_kernel/slides/3330/clang_linux_fosdem_19.pdf)
+    - video ([mp4](https://video.fosdem.org/2019/K.4.201/llvm_kernel.mp4), [webm](https://ftp.heanet.ie/mirrors/fosdem-video/2019/K.4.201/llvm_kernel.webm))
+    - [Phoronix Article](https://www.phoronix.com/scan.php?page=news_item&px=Google-2019-Clang-Kernel)
+  - **Linaro Connect 2019**
+    - [abstract](https://bkk19.sched.com/event/L2H5/bkk19-112-building-the-linux-kernel-with-clang)
+    - [slides](https://static.sched.com/hosted_files/bkk19/b5/Linaro%20Connect%20%2719.pdf)
+    - [video](https://connect.linaro.org/resources/bkk19/bkk19-112/)
+  - **Linux Plumbers Conference 2019**
+    - [abstract](https://linuxplumbersconf.org/event/4/contributions/521/)
+    - [slides](https://linuxplumbersconf.org/event/4/contributions/521/attachments/355/586/LPC-2019-toolchains-ClangBuiltLinux.pdf)
 
 # Blog Posts
 - [LFCS: Building the kernel with Clang](https://lwn.net/Articles/441018/)
