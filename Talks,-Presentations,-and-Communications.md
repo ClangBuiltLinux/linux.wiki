@@ -98,6 +98,9 @@
     - [slides](https://linuxplumbersconf.org/event/4/contributions/521/attachments/355/586/LPC-2019-toolchains-ClangBuiltLinux.pdf)
   - **Embedded Recipes 2019**
     - LLVM / Clang integration [slides](https://www.slideshare.net/ennael/embedded-recipes-2019-llvm-clang-integration), [video](https://www.youtube.com/watch?v=j-BtL8IVaLg)
+- 2020
+  - ClangBuiltLinux Meetup (Zurich)
+    - TODO: slides
 
 # Blog Posts
 - [LFCS: Building the kernel with Clang](https://lwn.net/Articles/441018/)
