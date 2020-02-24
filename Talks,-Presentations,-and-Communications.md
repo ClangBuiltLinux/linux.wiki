@@ -108,3 +108,7 @@
 - [LFCS 2012: LLVM and Linux](https://lwn.net/Articles/493312/)
 - [Control Flow Integrity in the Android kernel](https://android-developers.googleblog.com/2018/10/control-flow-integrity-in-android-kernel.html)
 - [Phoronix LLVMLinux tags](https://www.phoronix.com/scan.php?page=search&q=LLVMLinux)
+
+# Papers
+- [Fast and Precise Symbolic Analysis of Concurrency Bugs in Device Drivers](http://pdeligia.github.io/lib/papers/whoop_ase15.pdf)
+- [Effective Static Analysis of Concurrency: Use-After-Free Bugs in Linux Device Drivers](https://www.usenix.org/system/files/atc19-bai.pdf)
