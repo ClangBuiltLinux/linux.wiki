@@ -22,7 +22,7 @@ Example: Build Clang and LLD (projects) for X86 (targets) arch-only in a "stage1
 $ git clone git://github.com/ClangBuiltLinux/tc-build
 $ cd tc-build
 $ ./build-llvm.py --help
-$ ./build-llvm.py --projects "clang;lld" --targets "X86" -build-stage1-only
+$ ./build-llvm.py --projects "clang;lld" --targets "X86" --build-stage1-only
 ```
 
 Please see [that repo's README](https://github.com/ClangBuiltLinux/tc-build/blob/master/README.md) for more informations.
