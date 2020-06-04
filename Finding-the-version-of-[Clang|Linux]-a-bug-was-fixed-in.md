@@ -9,3 +9,11 @@ git describe --contains "$tag" | sed 's/~.*//'
 # Clang
 
 eh, depends on the r123456 svn-revision, which is not easy to map to a release version, and if it got cherry picked back to a bugfix release. WIP.
+
+
+# For finding which commit may have removed a string, try:
+
+```sh
+$ git log -S <string> <file>
+```
+(via Saravana Kannan)
