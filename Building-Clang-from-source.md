@@ -16,13 +16,16 @@ $ ninja
 You are interested in more optimized binaries and faster compile times?
 You are invited to use tc-build!
 
-Example: Build Clang and LLD (projects) for X86 (targets) arch-only in a "stage1" build-only
-
 ```
 $ git clone https://github.com/ClangBuiltLinux/tc-build
 $ cd tc-build
-$ ./build-llvm.py --help
-$ ./build-llvm.py --projects "clang;lld" --targets "X86" --build-stage1-only
+$ ./build-llvm.py
 ```
 
-Please see [that repo's README](https://github.com/ClangBuiltLinux/tc-build/blob/master/README.md) for more informations.
+If you do not have as powerful of a machine or are time restricted in some other way, you can build just Clang and LLD in a "stage 1" configuration (rather than the default of building a smaller `clang` and `lld` to build a fuller LLVM toolchain afterwards).
+
+```
+$ ./build-llvm.py --projects "clang;lld" --build-stage1-only
+```
+
+Please see [that repo's README](https://github.com/ClangBuiltLinux/tc-build/blob/master/README.md) for more information on properly using it.
