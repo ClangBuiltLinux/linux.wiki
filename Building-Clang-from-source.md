@@ -19,7 +19,7 @@ You are invited to use tc-build!
 Example: Build Clang and LLD (projects) for X86 (targets) arch-only in a "stage1" build-only
 
 ```
-$ git clone git://github.com/ClangBuiltLinux/tc-build
+$ git clone https://github.com/ClangBuiltLinux/tc-build
 $ cd tc-build
 $ ./build-llvm.py --help
 $ ./build-llvm.py --projects "clang;lld" --targets "X86" --build-stage1-only
