@@ -3,7 +3,7 @@
 Given `sha` of commit, we want to know the first tag that contains the fix.
 ```sh
 tag=$1
-git describe --contains "$tag" | sed 's/~.*//'
+git describe --match 'v*' --contains "$tag" | sed 's/[~^].*//'
 ```
 
 # Clang
