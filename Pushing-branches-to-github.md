@@ -8,7 +8,7 @@ $ git remote add github git@github.com:ClangBuiltLinux/linux.git
 $ git fetch github
 
 $ cd <existing llvm git checkout>
-$ git remote add github git remote add github git@github.com:ClangBuiltLinux/llvm.git
+$ git remote add github git@github.com:ClangBuiltLinux/llvm.git
 $ git fetch github
 
 $ cd <existing clang git checkout>
