@@ -25,5 +25,7 @@ Recommend installing [b4](https://pypi.org/project/b4/).
 ```sh
 $ b4 am <lore thread url> -o - | git am
 # example
-$ b4 am https://lore.kernel.org/lkml/CAKwvOdmsap8iB+H5JXiHYwSJFrtQ_krjNH7eQCGe7p-LjK7ftA@mail.gmail.com/T/\#t -o - | git am
+$ b4 am \
+  https://lore.kernel.org/lkml/CAKwvOdmsap8iB+H5JXiHYwSJFrtQ_krjNH7eQCGe7p-LjK7ftA@mail.gmail.com/T/\#t \
+  -o - | git am
 ```
