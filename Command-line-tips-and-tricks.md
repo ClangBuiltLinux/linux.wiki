@@ -30,3 +30,19 @@ $ b4 am \
 ```sh
 $ sudo rm -r /boot/config-$(uname -r) /boot/initrd.img-$(uname -r) /boot/System.map-$(uname -r) /boot/vmlinuz-$(uname -r) /lib/modules/$(uname -r)
 ```
+
+# Sending a patch to Linux upstream
+
+Simulate the check of your patch:
+```
+$ cd /path/to/linux.git
+$ git send-email --dry-run --to-cmd='scripts/checkpatch.pl' 0001-Makefile-correct-prefix-for-Clang-builds.patch
+```
+
+Simulate to get the list of maintainers:
+```
+$ git send-email --dry-run --to-cmd='scripts/get_maintainer.pl -i' 0001-Makefile-correct-prefix-for-Clang-builds.patch
+```
+
+1. Note: Drop `--dry-run` for a real submission.
+1. Note: Install the package of your distribution shipping `git-send-email` (Debian: `git-email`).
