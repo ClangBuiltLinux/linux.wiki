@@ -25,7 +25,7 @@ $ b4 am \
   -o - | git am
 ```
 
-# removing the currently installed kernel and modules
+# Removing the currently installed kernel and modules
 
 ```sh
 $ sudo rm -r /boot/config-$(uname -r) /boot/initrd.img-$(uname -r) /boot/System.map-$(uname -r) /boot/vmlinuz-$(uname -r) /lib/modules/$(uname -r)
