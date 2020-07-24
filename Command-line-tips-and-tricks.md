@@ -49,11 +49,14 @@ $ git send-email --dry-run --to-cmd='scripts/get_maintainer.pl -i' 0001-Makefile
 
 # Adding references to a commit-id in Git trees from <git.kernel.org>
 ```
-[ commit ]
-https://git.kernel.org/pub/scm/linux/kernel/git/tip/tip.git/commit/?id=6526b12de07588253a52577f42ec99fc7ca26a1f
-Short: https://git.kernel.org/tip/tip/c/6526b12de07588253a52577f42ec99fc7ca26a1f
+[ commit (sha1-id) ]
+Link: https://git.kernel.org/pub/scm/linux/kernel/git/tip/tip.git/commit/?id=6526b12de07588253a52577f42ec99fc7ca26a1f
+Link: https://git.kernel.org/tip/tip/c/6526b12de07588253a52577f42ec99fc7ca26a1f
+[ commit (12 digits) ]
+Link: https://git.kernel.org/pub/scm/linux/kernel/git/arm64/linux.git/commit/?id=7b7891c7bdfd
+Link: https://git.kernel.org/arm64/c/7b7891c7bdfd
 
 [ patch ]
-https://git.kernel.org/pub/scm/linux/kernel/git/tip/tip.git/patch/?id=6526b12de07588253a52577f42ec99fc7ca26a1f
-Short: https://git.kernel.org/tip/tip/p/6526b12de07588253a52577f42ec99fc7ca26a1f
+Link: https://git.kernel.org/pub/scm/linux/kernel/git/tip/tip.git/patch/?id=6526b12de07588253a52577f42ec99fc7ca26a1f
+Link: https://git.kernel.org/tip/tip/p/6526b12de07588253a52577f42ec99fc7ca26a1f
 ```
