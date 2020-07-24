@@ -56,7 +56,7 @@ Link: https://git.kernel.org/tip/tip/c/6526b12de07588253a52577f42ec99fc7ca26a1f
 Link: https://git.kernel.org/pub/scm/linux/kernel/git/arm64/linux.git/commit/?id=7b7891c7bdfd
 Link: https://git.kernel.org/arm64/c/7b7891c7bdfd
 
-Note: `tip/tip.git` -> `tip/tip` but `arm64/linux.git` -> `arm64` (even shorter when you have `linux.git` in the Link)
+Note: `tip/tip.git/commit` -> `tip/tip/c` but `arm64/linux.git/commit` -> `arm64/c` (even shorter when you have `linux.git` in the Link)
 
 [ patch ]
 Link: https://git.kernel.org/pub/scm/linux/kernel/git/tip/tip.git/patch/?id=6526b12de07588253a52577f42ec99fc7ca26a1f
