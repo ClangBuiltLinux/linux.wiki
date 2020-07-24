@@ -46,3 +46,14 @@ $ git send-email --dry-run --to-cmd='scripts/get_maintainer.pl -i' 0001-Makefile
 
 1. Note: Drop `--dry-run` for a real submission.
 1. Note: Install the package of your distribution shipping `git-send-email` (Debian: `git-email`).
+
+# Adding references to a commit-id in Git trees from <git.kernel.org>
+```
+[ commit ]
+https://git.kernel.org/pub/scm/linux/kernel/git/tip/tip.git/commit/?id=6526b12de07588253a52577f42ec99fc7ca26a1f
+Short: https://git.kernel.org/tip/tip/c/6526b12de07588253a52577f42ec99fc7ca26a1f
+
+[ patch ]
+https://git.kernel.org/pub/scm/linux/kernel/git/tip/tip.git/patch/?id=6526b12de07588253a52577f42ec99fc7ca26a1f
+Short: https://git.kernel.org/tip/tip/p/6526b12de07588253a52577f42ec99fc7ca26a1f
+```
