@@ -109,7 +109,10 @@
     - [Fighting Uninitialized Memory in the Kernel](https://clangbuiltlinux.github.io/CBL-meetup-2020-slides/glider/Fighting_uninitialized_memory_%40_CBL_Meetup_2020.pdf)
     - [Debugging LLVM](https://clangbuiltlinux.github.io/CBL-meetup-2020-slides/nick/debugging_llvm.html)
   - Linux Plumbers Conf 2020 (Virtual)
-    - https://www.linuxplumbersconf.org/blog/2020/llvm-microconference-accepted-into-2020-linux-plumbers-conference/
+    - [Announcement](https://www.linuxplumbersconf.org/blog/2020/llvm-microconference-accepted-into-2020-linux-plumbers-conference/)
+    - [Schedule](https://linuxplumbersconf.org/event/7/sessions/84/)
+    - [Live stream](https://www.youtube.com/watch?v=FFjV9f_Ub9o)
+    - [Slides](https://github.com/ClangBuiltLinux/plumbers-2020-slides)
 
 # Blog Posts
 - [LFCS: Building the kernel with Clang](https://lwn.net/Articles/441018/)
