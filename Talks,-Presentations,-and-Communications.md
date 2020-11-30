@@ -121,6 +121,14 @@
 - [Control Flow Integrity in the Android kernel](https://android-developers.googleblog.com/2018/10/control-flow-integrity-in-android-kernel.html)
 - [Phoronix LLVMLinux tags](https://www.phoronix.com/scan.php?page=search&q=LLVMLinux)
 - [Building and using Cuttlefish](https://nathanchance.dev/posts/building-using-cuttlefish/)
+- [Success : Ubuntu 17.10 x86_64 - VMware Player - LLVM/clang-built kernel and kernel modules](https://victorymindtalk.blogspot.com/2018/08/success-ubuntu-1710-x8664-vmware-player.html)
+- [Success : VirtualBox(LLVM/clang-built): Ubuntu 17.10 x86_64(LLVM/clang-built kernel/modules)](https://victorymindtalk.blogspot.com/2018/08/success-virtualboxllvmclang-built.html)
+- [Success: Bring-up of LLVM/clang-built Linux ARM(32-bit) kernel for Android - Nexus 5](https://victorymindtalk.blogspot.com/2018/08/success-bring-up-of-llvmclang-built.html)
+- [Success : CentOS 7 x86_64 on LLVM/clang-built kernel with LLVM/clang-built : NVIDIA, VirtualBox, VMware Player modules](http://victorymindtalk.blogspot.com/2018/09/success-centos-7-x8664-on-llvmclang.html)
+- [Success : Arch Linux x86_64 on LLVM/clang-built and LLVM/LLD-linked : Linux kernel + all modules including that of NVIDIA, VirtualBox, VMware Player](https://victorymindtalk.blogspot.com/2018/09/success-arch-linux-x8664-on-llvmclang.html)
+- [Success : Ubuntu 17.10 x86_64 on LLVM/clang-built kernel with NVIDIA, VirtualBox, VMware Player modules](https://victorymindtalk.blogspot.com/2018/08/success-ubuntu-17.html)
+- [Success : Fedora 28 x86_64 on LLVM/clang-built kernel with LLVM/clang-built : NVIDIA, VirtualBox, VMware Player modules](http://victorymindtalk.blogspot.com/2018/08/success-fedora-28-x8664-on-llvmclang.html)
+
 
 # Papers
 - [Fast and Precise Symbolic Analysis of Concurrency Bugs in Device Drivers](http://pdeligia.github.io/lib/papers/whoop_ase15.pdf)
