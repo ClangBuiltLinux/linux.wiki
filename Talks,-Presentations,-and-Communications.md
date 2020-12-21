@@ -113,6 +113,7 @@
     - [Schedule](https://linuxplumbersconf.org/event/7/sessions/84/)
     - [Live stream](https://www.youtube.com/watch?v=FFjV9f_Ub9o)
     - [Slides](https://github.com/ClangBuiltLinux/plumbers-2020-slides)
+  - [Towards Learning From Linux Configurations' Failures with Clang](https://www.youtube.com/watch?v=7_Vn9qB2j1Q)
 
 # Blog Posts
 - [LFCS: Building the kernel with Clang](https://lwn.net/Articles/441018/)
