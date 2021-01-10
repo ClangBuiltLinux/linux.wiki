@@ -13,7 +13,7 @@ $ git log -S <string> <file>
 ```
 (via Saravana Kannan)
 
-# For fetching a patch series from the mailing list
+# Fetching a single patch or series from LKML
 
 Link: https://www.kernel.org/lore.html
 
