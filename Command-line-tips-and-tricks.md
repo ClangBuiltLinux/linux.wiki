@@ -25,7 +25,7 @@ Recommend installing [b4](https://pypi.org/project/b4/).
 ```sh
 # Examples
 
-link="https://lore.kernel.org/lkml/CAKwvOdmsap8iB+H5JXiHYwSJFrtQ_krjNH7eQCGe7p-LjK7ftA@mail.gmail.com/T/\#"
+link="https://lore.kernel.org/r/CAKwvOdmsap8iB+H5JXiHYwSJFrtQ_krjNH7eQCGe7p-LjK7ftA@mail.gmail.com"
 
 # Apply patch series in local Git:
 $ b4 am $link -o - | git am
