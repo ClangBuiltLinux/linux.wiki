@@ -23,17 +23,14 @@ Link: https://www.kernel.org/lore.html
 Recommend installing [b4](https://pypi.org/project/b4/).
 
 ```sh
-$ b4 am <lore thread url> -o - | git am
+# Examples
 
-# examples
-link="https://lore.kernel.org/r/CAKwvOdmsap8iB+H5JXiHYwSJFrtQ_krjNH7eQCGe7p-LjK7ftA@mail.gmail.com"
-or
 link="https://lore.kernel.org/lkml/CAKwvOdmsap8iB+H5JXiHYwSJFrtQ_krjNH7eQCGe7p-LjK7ftA@mail.gmail.com/T/\#"
 
-Apply patch series in local Git:
+# Apply patch series in local Git:
 $ b4 am $link -o - | git am
 
-Download patch series:
+# Download patch series:
 $ b4 -d am $link
 ```
 
