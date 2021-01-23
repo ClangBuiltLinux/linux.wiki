@@ -99,7 +99,7 @@
   - **Embedded Recipes 2019**
     - LLVM / Clang integration [slides](https://www.slideshare.net/ennael/embedded-recipes-2019-llvm-clang-integration), [video](https://www.youtube.com/watch?v=j-BtL8IVaLg)
 - 2020
-  - ClangBuiltLinux Meetup (Zurich)
+  - **ClangBuiltLinux Meetup (Zurich)**
     - [Welcome](https://clangbuiltlinux.github.io/CBL-meetup-2020-slides/nick/welcome.html)
     - [Exploring Speeding Up a Linux Kernel Build with LLVM Tools and Technologies](https://github.com/ClangBuiltLinux/CBL-meetup-2020-slides/blob/master/nathan/Exploring_Speeding_Up_a_Linux_Kernel_Build_with_LLVM_Tools_and_Technologies.pdf)
     - [LLVM/Clang and ARM 32-bit](https://github.com/ClangBuiltLinux/CBL-meetup-2020-slides/blob/master/stefan/LLVM_Clang%20and%20ARM%2032-bit.pdf)
@@ -116,7 +116,7 @@
   - [Towards Learning From Linux Configurations' Failures with Clang](https://www.youtube.com/watch?v=7_Vn9qB2j1Q)
   - [A chat with Nick Desaulniers on compiling the Linux Kernel for m68k with LLVM](https://www.youtube.com/watch?v=xN7MmnFbHRI)
 - 2021
-  - ** LinuxConfAU'21 **
+  - **LinuxConfAU'21**
     - [ClangBuiltLinux - What's Next?](https://lca2021.linux.org.au/schedule/presentation/107/?embed)
 
 # Blog Posts
