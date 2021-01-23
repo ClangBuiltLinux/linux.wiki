@@ -120,7 +120,7 @@
   - [A chat with Nick Desaulniers on compiling the Linux Kernel for m68k with LLVM](https://www.youtube.com/watch?v=xN7MmnFbHRI)
 - 2021
   - **LinuxConfAU'21**
-    - [ClangBuiltLinux - What's Next?](https://lca2021.linux.org.au/schedule/presentation/107/?embed)
+    - [ClangBuiltLinux - What's Next?](https://lca2021.linux.org.au/schedule/presentation/107/?embed) [slides](https://lca-kernel.ozlabs.org/2021-Desaulniers-ClangBuiltLinux_Whats_Next.pdf)
 
 # Blog Posts
 - [LFCS: Building the kernel with Clang](https://lwn.net/Articles/441018/)
