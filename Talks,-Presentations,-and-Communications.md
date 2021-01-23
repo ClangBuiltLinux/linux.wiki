@@ -115,6 +115,9 @@
     - [Slides](https://github.com/ClangBuiltLinux/plumbers-2020-slides)
   - [Towards Learning From Linux Configurations' Failures with Clang](https://www.youtube.com/watch?v=7_Vn9qB2j1Q)
   - [A chat with Nick Desaulniers on compiling the Linux Kernel for m68k with LLVM](https://www.youtube.com/watch?v=xN7MmnFbHRI)
+- 2021
+  - ** LinuxConfAU'21 **
+    - [ClangBuiltLinux - What's Next?](https://lca2021.linux.org.au/schedule/presentation/107/?embed)
 
 # Blog Posts
 - [LFCS: Building the kernel with Clang](https://lwn.net/Articles/441018/)
