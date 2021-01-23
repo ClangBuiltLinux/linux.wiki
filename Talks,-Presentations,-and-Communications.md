@@ -108,7 +108,7 @@
     - [LLVM: History as I Remember It / ASM Goto w/ Outputs](https://github.com/ClangBuiltLinux/CBL-meetup-2020-slides/blob/master/bill/History%20As%20I%20Remember%20It.pdf)
     - [Fighting Uninitialized Memory in the Kernel](https://clangbuiltlinux.github.io/CBL-meetup-2020-slides/glider/Fighting_uninitialized_memory_%40_CBL_Meetup_2020.pdf)
     - [Debugging LLVM](https://clangbuiltlinux.github.io/CBL-meetup-2020-slides/nick/debugging_llvm.html)
-  - Linux Plumbers Conf 2020 (Virtual)
+  - **Linux Plumbers Conf 2020 (Virtual)**
     - [Announcement](https://www.linuxplumbersconf.org/blog/2020/llvm-microconference-accepted-into-2020-linux-plumbers-conference/)
     - [Schedule](https://linuxplumbersconf.org/event/7/sessions/84/)
     - [Live stream](https://www.youtube.com/watch?v=FFjV9f_Ub9o)
