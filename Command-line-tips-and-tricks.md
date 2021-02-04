@@ -28,10 +28,10 @@ Recommend installing [b4](https://pypi.org/project/b4/).
 # Link to patch (series)
 link="https://lore.kernel.org/r/CAKwvOdmsap8iB+H5JXiHYwSJFrtQ_krjNH7eQCGe7p-LjK7ftA@mail.gmail.com"
 
-# Apply patch (series) in local Git:
+# Apply patch (series) in local Git
 $ b4 am $link -o - | git am
 
-# Download patch (series):
+# Download patch (series)
 $ b4 -d am $link
 ```
 
