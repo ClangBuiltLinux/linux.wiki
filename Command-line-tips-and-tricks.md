@@ -22,9 +22,8 @@ Link: https://www.kernel.org/lore.html
 
 Recommend installing [b4](https://pypi.org/project/b4/).
 
+Examples:
 ```sh
-# Examples
-
 # Link to patch (series)
 link="https://lore.kernel.org/r/CAKwvOdmsap8iB+H5JXiHYwSJFrtQ_krjNH7eQCGe7p-LjK7ftA@mail.gmail.com"
 
