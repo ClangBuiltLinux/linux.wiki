@@ -19,3 +19,7 @@ index a5fe72c504ff..b59db288da28 100644
 
 todo: kbuild
 ie. bookmark: https://stackoverflow.com/a/16489377
+
+CLANG_FLAGS    += $(call cc-disable-warning,foo,)
+
+is your friend when bisecting the compiler.
