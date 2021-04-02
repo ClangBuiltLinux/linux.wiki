@@ -16,3 +16,6 @@ index a5fe72c504ff..b59db288da28 100644
  # $(ld-option,<flag>)
  # Return y if the linker supports <flag>, n otherwise
 ```
+
+todo: kbuild
+ie. bookmark: https://stackoverflow.com/a/16489377
