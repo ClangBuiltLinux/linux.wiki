@@ -13,6 +13,13 @@ $ git log -S <string> <file>
 ```
 (via Saravana Kannan)
 
+# Formatting a commit line
+
+```sh
+$ git show --format=format:'commit %h ("%s")' 69d0db01e210e07fe915e5da91b54a867cda040f | head -n1
+commit 69d0db01e210 ("ubsan: remove CONFIG_UBSAN_OBJECT_SIZE")
+```
+
 # Fetching a single patch or series from LKML
 
 Link: https://www.kernel.org/lore.html
