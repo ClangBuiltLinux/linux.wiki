@@ -64,3 +64,27 @@ $ git send-email --dry-run --to-cmd='scripts/get_maintainer.pl -i' 0001-Makefile
 
 1. Note: Drop `--dry-run` for a real submission.
 1. Note: Install the package of your distribution shipping `git-send-email` (Debian: `git-email`).
+
+# Formatting commit references in commit messages
+
+When referring to a previous commit in your commit message, it needs to be in a specific format:
+
+```
+commit 2de9e73d252d ("nfsd: use correct format characters")
+```
+
+Add this to your `.gitconfig` file:
+
+```
+[pretty]
+	commit = commit %h (\"%s\")
+```
+
+And then generate the formatted message like so:
+
+```
+$ git log -1 --pretty=commit 2de9e73d252d2f1100fcf4dfd7013cc4a93d82d6
+commit 2de9e73d252d ("nfsd: use correct format characters")
+```
+
+Similarly can be done for `Fixes: ...` messages.
