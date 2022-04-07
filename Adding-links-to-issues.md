@@ -46,7 +46,7 @@ When referring to mailing list discussions and patches, [lore.kernel.org](https:
 
 Websites such as [lkml.org](https://lkml.org), [marc.info](https://marc.info), and [spinics.net](https://www.spinics.net) should be avoided whenever possible, as they are not under direct control of the kernel community and their links have no message ID in them so finding discussions if the link goes dead is nearly impossible.
 
-Lore links follow the form of `https://lore.kernel.org/<MAILING_LIST>/<MESSAGE_ID>` (e.g. https://lore.kernel.org/lkml/87v8z90y7t.fsf@mpe.ellerman.id.au/). Whenever possible, `<MAILING_LIST>` should be `r` or `all`, which should always allow the message to be found, regardless of what mailing list it actually went to (e.g. https://lore.kernel.org/r/87v8z90y7t.fsf@mpe.ellerman.id.au/).
+Lore links follow the form of `https://lore.kernel.org/<MAILING_LIST>/<MESSAGE_ID>` (e.g. https://lore.kernel.org/lkml/87v8z90y7t.fsf@mpe.ellerman.id.au/) or `https://lore.kernel.org/<MESSAGE_ID>` (e.g. https://lore.kernel.org/87v8z90y7t.fsf@mpe.ellerman.id.au//). The latter is preferred, as it will show the full thread across all mailing lists, as sometimes a particular mailing list is only added to CC in the middle of a thread.
 
 ## LLVM bug reports
 
