@@ -122,6 +122,9 @@
 - 2021
   - **LinuxConfAU'21**
     - [ClangBuiltLinux - What's Next?](https://lca2021.linux.org.au/schedule/presentation/107/?embed), [slides](https://lca-kernel.ozlabs.org/2021-Desaulniers-ClangBuiltLinux_Whats_Next.pdf), [video](https://youtu.be/GpiWVXKs9Z0)
+- 2022
+  - **Live Embedded Event**
+    - [LLVM tools for the Linux kernel](https://www.youtube.com/watch?v=W4zdEDpvR5c) - Michael Opdenacker, Bootlin
 
 # Blog Posts
 - [LFCS: Building the kernel with Clang](https://lwn.net/Articles/441018/)
