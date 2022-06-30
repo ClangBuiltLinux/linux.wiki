@@ -125,6 +125,8 @@
 - 2022
   - **Live Embedded Event**
     - [LLVM tools for the Linux kernel](https://www.youtube.com/watch?v=W4zdEDpvR5c) - Michael Opdenacker, Bootlin
+  - **Euro LLVM '22**
+    - [Experiences of OS distributions using LLVM as their main toolchain](https://www.youtube.com/watch?v=h9xg8Y8byIg&t=573s) - Bero Rozenkranzer
 
 # Blog Posts
 - [LFCS: Building the kernel with Clang](https://lwn.net/Articles/441018/)
