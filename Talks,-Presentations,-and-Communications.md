@@ -128,6 +128,8 @@
   - **Euro LLVM '22**
     - [Experiences of OS distributions using LLVM as their main toolchain](https://www.youtube.com/watch?v=h9xg8Y8byIg&t=573s) - Bero Rozenkranzer
   - Intern Presentation: Enabling -Wformat and Clang profiling - Justin Stitt, [video](https://youtu.be/K1aKoKKs4rg), [slides](https://github.com/ClangBuiltLinux/profiling/blob/main/pprof/Intern%20Project%202nd%20presentation%20(no%20animations)%20-%20justinstitt%40.pdf)
+  - **ClangBuiltLinux Meetup 2022**
+    - [talks](https://github.com/ClangBuiltLinux/cbl-meetup)
 
 # Blog Posts
 - [LFCS: Building the kernel with Clang](https://lwn.net/Articles/441018/)
