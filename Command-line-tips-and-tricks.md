@@ -82,3 +82,11 @@ $ git send-email --dry-run --to-cmd='scripts/get_maintainer.pl -i' 0001-Makefile
 
 1. Note: Drop `--dry-run` for a real submission.
 1. Note: Install the package of your distribution shipping `git-send-email` (Debian: `git-email`).
+
+# Bisecting configs
+
+Make sure to set `LLVM=1` when running `tools/testing/ktest/config-bisect.pl`.
+
+```
+$ LLVM=1 ./tools/testing/ktest/config-bisect.pl
+```
