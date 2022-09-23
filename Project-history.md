@@ -27,3 +27,5 @@
 - 2019 LLD, llvm-ar enabled
 - 2020
   - LLD becomes default kernel linker in CrOS [1](https://chromium-review.googlesource.com/c/chromiumos/overlays/chromiumos-overlay/+/1893724) [2](https://chromium-review.googlesource.com/c/chromiumos/overlays/board-overlays/+/2048565)
+- 2022
+  - Facebook/Meta start using Clang built kernels in production. [0](https://www.phoronix.com/news/Meta-Linux-Kernel-Live-Patching)
