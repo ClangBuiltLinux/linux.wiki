@@ -90,3 +90,9 @@ Make sure to set `LLVM=1` when running `tools/testing/ktest/config-bisect.pl`.
 ```
 $ LLVM=1 ./tools/testing/ktest/config-bisect.pl
 ```
+
+# Running KUnit with LLVM
+
+```
+$ ./tools/testing/kunit/kunit.py run --arch=i386 memcpy --make_options LLVM=1
+```
