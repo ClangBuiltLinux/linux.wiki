@@ -130,6 +130,9 @@
   - Intern Presentation: Enabling -Wformat and Clang profiling - Justin Stitt, [video](https://youtu.be/K1aKoKKs4rg), [slides](https://github.com/ClangBuiltLinux/profiling/blob/main/pprof/Intern%20Project%202nd%20presentation%20(no%20animations)%20-%20justinstitt%40.pdf)
   - **ClangBuiltLinux Meetup 2022**
     - [talks](https://github.com/ClangBuiltLinux/cbl-meetup)
+  - **Linux Plumbers Conf 2022**
+    - How I started chasing speculative type confusion bugs in the kernel and ended up with 'real' ones - [abstract](https://lpc.events/event/16/contributions/1211/) [slides](https://lpc.events/event/16/contributions/1211/attachments/979/1981/LPC2022_slides_Jakob_Koschel.pdf)
+    - [Toolchains track](https://lpc.events/event/16/sessions/132/#20220914)
 
 # Blog Posts
 - [LFCS: Building the kernel with Clang](https://lwn.net/Articles/441018/)
