@@ -150,3 +150,4 @@
 # Papers
 - [Fast and Precise Symbolic Analysis of Concurrency Bugs in Device Drivers](http://pdeligia.github.io/lib/papers/whoop_ase15.pdf)
 - [Effective Static Analysis of Concurrency: Use-After-Free Bugs in Linux Device Drivers](https://www.usenix.org/system/files/atc19-bai.pdf)
+- [Where Does It Go? Refining Indirect-Call Targets with Multi-Layer Type Analysis](https://www-users.cse.umn.edu/~kjlu/papers/mlta.pdf)
