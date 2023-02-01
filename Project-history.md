@@ -30,5 +30,6 @@
 - 2021
   - Clang integrated assembler working for most architectures.
   - Google starts using Clang built kernels in production.
+  - [Chimera Linux](https://chimera-linux.org/) is created, using clang built kernels
 - 2022
   - Facebook/Meta start using Clang built kernels in production. [0](https://www.phoronix.com/news/Meta-Linux-Kernel-Live-Patching)
