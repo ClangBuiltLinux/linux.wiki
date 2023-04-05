@@ -25,7 +25,7 @@ $ ./build-llvm.py
 If you do not have as powerful of a machine or are time restricted in some other way, you can build just Clang and LLD in a "stage 1" configuration (rather than the default of building a smaller `clang` and `lld` to build a fuller LLVM toolchain afterwards).
 
 ```
-$ ./build-llvm.py --projects "clang;lld" --build-stage1-only
+$ ./build-llvm.py --projects clang lld --build-stage1-only
 ```
 
-Please see [that repo's README](https://github.com/ClangBuiltLinux/tc-build/blob/master/README.md) for more information on properly using it.
+Please see [that repo's README](https://github.com/ClangBuiltLinux/tc-build/blob/main/README.md) for more information on properly using it.
