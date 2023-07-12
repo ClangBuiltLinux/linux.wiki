@@ -133,6 +133,9 @@
   - **Linux Plumbers Conf 2022**
     - How I started chasing speculative type confusion bugs in the kernel and ended up with 'real' ones - [abstract](https://lpc.events/event/16/contributions/1211/) [slides](https://lpc.events/event/16/contributions/1211/attachments/979/1981/LPC2022_slides_Jakob_Koschel.pdf)
     - [Toolchains track](https://lpc.events/event/16/sessions/132/#20220914)
+- 2023
+  - **EuroLLVM**
+    - [2023 EuroLLVM - Optimizing the Linux Kernel with LLVM BOLT](https://youtu.be/ivTCCTSMGZg)
 
 # Blog Posts
 - [LFCS: Building the kernel with Clang](https://lwn.net/Articles/441018/)
