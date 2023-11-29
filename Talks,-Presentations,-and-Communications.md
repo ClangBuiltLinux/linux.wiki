@@ -136,6 +136,9 @@
 - 2023
   - **EuroLLVM**
     - [2023 EuroLLVM - Optimizing the Linux Kernel with LLVM BOLT](https://youtu.be/ivTCCTSMGZg)
+  - **ClangBuiltLinux Meetup 2023**
+    - Making LLVM Faster with Build Time Optimization - [slides](https://github.com/ClangBuiltLinux/cbl-meetup-2023/blob/main/nathan_making_llvm_faster_with_build_time_optimization_technologies.pdf)
+  - **Linux Plumbers Conf 2023** - [Toolchain track](https://www.youtube.com/live/d_mG3C2Gtm4?si=2mBe8izU4v3m91OW&t=601)
 
 # Blog Posts
 - [LFCS: Building the kernel with Clang](https://lwn.net/Articles/441018/)
