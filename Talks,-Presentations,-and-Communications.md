@@ -139,6 +139,9 @@
   - **ClangBuiltLinux Meetup 2023**
     - Making LLVM Faster with Build Time Optimization - [slides](https://github.com/ClangBuiltLinux/cbl-meetup-2023/blob/main/nathan_making_llvm_faster_with_build_time_optimization_technologies.pdf)
   - **Linux Plumbers Conf 2023** - [Toolchain track](https://www.youtube.com/live/d_mG3C2Gtm4?si=2mBe8izU4v3m91OW&t=601)
+- 2024
+  - TODO: plumbers 2024
+  - **Mentorship Session: Using Clang and LLVM to Build the Linux Kernel** - [slides](https://nathanchance.dev/lf_mentorship.pdf) - [video](https://www.youtube.com/watch?v=y458QwEfSsU)
 
 # Blog Posts
 - [LFCS: Building the kernel with Clang](https://lwn.net/Articles/441018/)
