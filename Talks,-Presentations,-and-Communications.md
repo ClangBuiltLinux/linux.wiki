@@ -141,6 +141,9 @@
   - **Linux Plumbers Conf 2023** - [Toolchain track](https://www.youtube.com/live/d_mG3C2Gtm4?si=2mBe8izU4v3m91OW&t=601)
 - 2024
   - TODO: plumbers 2024
+  - **Linux Plumbers Conf 2024**
+    - Kernel optimization with BOLT - [LWN](https://lwn.net/Articles/993828/)
+    - AutoFDO and Propeller - [LWN](https://lwn.net/Articles/995397/)
   - **Mentorship Session: Using Clang and LLVM to Build the Linux Kernel** - [slides](https://nathanchance.dev/lf_mentorship.pdf) - [video](https://www.youtube.com/watch?v=y458QwEfSsU)
 
 # Blog Posts
