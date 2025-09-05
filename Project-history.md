@@ -4,6 +4,8 @@
   - [LLVM cfe-dev post about successful build+boot](https://lists.llvm.org/pipermail/cfe-dev/2010-October/011711.html)
 - 2011
   - [LLL Project](https://github.com/lll-project)
+- 2013
+  [Linux kernel and user space for Hexagon DSP with LLVM - A. Dasgupta & P. Potoplyak, Qualcomm](https://www.youtube.com/watch?v=N5-Z2FQ4qtI)
 - 2012-2016
   - LLVMLinux Project
     - [commits](http://git.linuxfoundation.org/?p=llvmlinux.git;a=shortlog;pg=22)
